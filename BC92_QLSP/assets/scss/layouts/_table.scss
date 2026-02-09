@@ -1,0 +1,42 @@
+.sp-thongbao {
+    display: none;
+    color: red;
+
+}
+
+.table {
+    width: 100%;
+    table-layout: fixed;
+}
+
+
+
+.table td {
+    vertical-align: middle;
+}
+
+#tblDanhSachSP tr {
+    min-width: 1200px;
+
+    img {
+        width: 100%;
+    }
+}
+
+@include responsive("large") {
+    .table {
+        width: 100%;
+        table-layout: unset;
+    }
+
+    .table td {
+        padding: .50rem !important;
+    }
+
+    #tblDanhSachSP tr {
+
+        img {
+            width: 100%;
+        }
+    }
+}

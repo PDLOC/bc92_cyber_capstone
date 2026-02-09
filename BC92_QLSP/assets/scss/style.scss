@@ -1,0 +1,17 @@
+@import "./base/reset";
+
+
+@import "./helpers/mixin";
+@import "./helpers/variables";
+
+@import "./components/load";
+@import "./layouts/header";
+@import "./layouts/table";
+
+
+#container {
+    min-width: 310px;
+    max-width: 800px;
+    height: 400px;
+    margin: 0 auto;
+}

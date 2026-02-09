@@ -1,0 +1,31 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.header {
+  text-align: center;
+  margin-top: 100px;
+  font-size: 20px;
+  font-weight: bold;
+}
+.header .title {
+  margin-bottom: 60px;
+  color: #2a73dd;
+}
+.header a {
+  text-decoration: none;
+  color: black;
+  background-color: white;
+  margin: 30px;
+  transition: all 0.2s ease-in;
+  border: 1px solid white;
+  padding: 20px;
+  border-radius: 20px;
+}
+.header a:hover {
+  color: white;
+  background-color: black;
+  border: 1px solid black;
+}/*# sourceMappingURL=style.css.map */

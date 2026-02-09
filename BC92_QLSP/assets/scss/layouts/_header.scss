@@ -1,0 +1,19 @@
+@include responsive("large") {
+    .title {
+        text-align: center;
+    }
+}
+
+@include responsive("small-down") {
+    .section1 {
+        width: 100%;
+
+        .them {
+            width: 50%;
+        }
+
+        .filter {
+            width: 50%;
+        }
+    }
+}
