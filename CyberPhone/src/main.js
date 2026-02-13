@@ -80,11 +80,14 @@ window.addToCart = addToCart;
 
 const getListCarts = () => {
     const data = localStorage.getItem("carts");
+    let qty = 0;
     if (data) {
         carts = JSON.parse(data);
-        document.getElementById("listCart").innerText = carts.length + `+`;
+        carts.forEach(product => {
+            qty += product.quantity;
+        })
     }
-
+    document.getElementById("listCart").innerText = qty + `+`;
 };
 getListCarts();
 
